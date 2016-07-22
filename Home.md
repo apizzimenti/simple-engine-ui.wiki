@@ -7,6 +7,3 @@ simple-engine is a set of two tools that are aimed at making text-based games ea
 - [x] proper default values for core
 - [ ] ui 0.3.0 (first major release)
 - [ ] ui typewriter event handling
-
-### contact
-You can contact me through GitHub, or email me at `pizzimentianthony@gmail.com`.
