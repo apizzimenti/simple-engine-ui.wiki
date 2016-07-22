@@ -117,8 +117,6 @@ Include the main javascript and css files in your `index.html` file (or whicheve
     <body>
         <script href="path/to/simple-engine-ui.js"></script>
         <script href="index.js"></script>
-            
-        <div id="simple-engine"></div>
     </body>
 </html>
 ```
