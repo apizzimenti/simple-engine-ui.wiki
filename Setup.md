@@ -1,5 +1,3 @@
-# setup
-
 This article covers how to use simple-engine's `core` and `ui` modules.
 
 ### `core`
