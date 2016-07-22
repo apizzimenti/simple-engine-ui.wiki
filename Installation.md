@@ -1,5 +1,3 @@
-# installation
-
 Requirements: [**Node.js**](https://nodejs.org/en/download/), [**Python 3.x**](https://www.python.org/downloads/)
 
 This project has few major requirements, however `pip` and `bower` are good things to have before you go ahead and install.
